@@ -5,6 +5,7 @@ node_modules/
 dist/
 
 # Wrangler & Cloudflare local state
+.cloudflare/
 .wrangler/
 .dev.vars*
 
